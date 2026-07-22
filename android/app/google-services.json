@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "2846841719",
+    "project_id": "appp-ed68c",
+    "storage_bucket": "appp-ed68c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2846841719:android:8a9e2b2750b994fd109f72",
+        "android_client_info": {
+          "package_name": "com.example.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHb7gxKygqxwGP1lw4doYS4ln-rpTNkQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
